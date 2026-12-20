@@ -10,9 +10,8 @@ jobs:
           distribution: temurin
           java-version: 21
       - uses: gradle/actions/setup-gradle@v4
-      - run: python3 tools/gen_packs.py
       - run: chmod +x gradlew && ./gradlew build --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: DenezoEsp-jar
+          name: DenezoClient-jar
           path: build/libs/*.jar
